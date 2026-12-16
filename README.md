@@ -1,5 +1,5 @@
 <h1 align="center">Erick Mesquita</h1>
-<p align="center"><strong>Analista de Dados · Ciência da Computação · Desenvolvimento de software</strong></p>
+<p align="center"><strong>Analista de Dados · Formado em Ciência da Computação · Desenvolvimento de software</strong></p>
 <p align="center">Transformando dados em decisões e ideias em soluções digitais.</p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Sou analista de dados e estudante de Ciência da Computação. Tenho interesse em inteligência de negócios, automação de processos e desenvolvimento de aplicações que resolvam problemas reais.
+Sou analista de dados, formado em Ciência da Computação. Tenho interesse em inteligência de negócios, automação de processos e desenvolvimento de aplicações que resolvam problemas reais.
 
 - **Dados e BI:** consultas SQL, tratamento de dados, indicadores e dashboards.
 - **Automação:** integração de processos, scripts e redução de tarefas repetitivas.
